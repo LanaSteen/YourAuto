@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="YourAuto.Application/YourAuto.Application.csproj" />
+  <Project Path="YourAuto.Domain/YourAuto.Domain.csproj" />
+  <Project Path="YourAuto.Infrastruqcture/YourAuto.Infrastruqcture.csproj" />
+  <Project Path="YourAuto.UI/YourAuto.UI.csproj" />
+</Solution>
